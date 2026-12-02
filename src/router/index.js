@@ -1,3 +1,6 @@
+// PROTOTYPE: self-service pages, see nccf/selfservice/README.md
+import getSelfServiceRoutes, { selfServicePathSegment } from '../../nccf/selfservice/routes.js';
+
 // Keep the following constants in sync with the routes below.
 
 // Browser paths that point to external content, optionally prefixed by a tool route.
@@ -6,7 +9,7 @@ export const externalBrowserPathRE = /^\/((search|validation|management\/[\w-]+)
 
 // First path segments that are taken by routes other than browse, browser paths starting with them get the /browse prefix.
 // Add new top-level routes.
-export const reservedBrowserPathSegments = ['auth', 'browse', 'external', 'favorites', 'management', 'search', 'validation'];
+export const reservedBrowserPathSegments = ['auth', 'browse', 'external', 'favorites', 'management', 'search', 'validation', selfServicePathSegment];
 export const escapedBrowserPathRE = /^\/?browse(?:\/(.*))?$/;
 
 function catchAllString(route) {
@@ -105,6 +108,9 @@ function getRoutes(config) {
       mode: 'create-collection'
     })
   });
+
+  // PROTOTYPE: self-service pages
+  routes.push(...getSelfServiceRoutes());
 
   routes.push({
     path: "/:pathMatch(.*)*",

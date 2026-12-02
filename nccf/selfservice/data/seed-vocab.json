@@ -1,0 +1,96 @@
+{
+  "platforms": [
+    {
+      "uuid": "586db0b3-5f94-466e-b7c1-a2dbedc0c1fc",
+      "name": "NOAA-20",
+      "longName": "Joint Polar Satellite System - 1",
+      "category": "Space-based Platforms › Earth Observation Satellites › Joint Polar Satellite System (JPSS)"
+    },
+    {
+      "uuid": "a1bc9381-a17a-4028-813a-14e971917a01",
+      "name": "NOAA-21",
+      "longName": "Joint Polar Satellite System - 2",
+      "category": "Space-based Platforms › Earth Observation Satellites › Joint Polar Satellite System (JPSS)"
+    },
+    {
+      "uuid": "85a52725-e6a1-430a-8506-c08c59ef31c7",
+      "name": "Suomi-NPP",
+      "longName": "Suomi National Polar-orbiting Partnership",
+      "category": "Space-based Platforms › Earth Observation Satellites › Joint Polar Satellite System (JPSS)"
+    },
+    {
+      "uuid": "cbc78fde-7247-4906-b553-92c125fd848d",
+      "name": "GOES-16",
+      "longName": "Geostationary Operational Environmental Satellite 16",
+      "category": "Space-based Platforms › Earth Observation Satellites › Geostationary Operational Environmental Satellite (GOES)"
+    },
+    {
+      "uuid": "1d7d9f4c-18f5-49f2-bb53-1fb93efbbbc3",
+      "name": "GOES-18",
+      "longName": "Geostationary Operational Environmental Satellite 18",
+      "category": "Space-based Platforms › Earth Observation Satellites › Geostationary Operational Environmental Satellite (GOES)"
+    },
+    {
+      "uuid": "4b0e1c87-a60a-400e-807b-4603754925f9",
+      "name": "GOES-19",
+      "longName": "Geostationary Operational Environmental Satellite 19",
+      "category": "Space-based Platforms › Earth Observation Satellites › Geostationary Operational Environmental Satellite (GOES)"
+    },
+    {
+      "uuid": "c9f84df0-e807-46e3-8fce-c33e9201fbc2",
+      "name": "METOP-B",
+      "longName": "Meteorological Operational Satellite - B",
+      "category": "Space-based Platforms › Earth Observation Satellites › Meteorological Operational Satellite (METOP)"
+    },
+    {
+      "uuid": "6120cea0-c943-4c7c-bddd-8d8648d58022",
+      "name": "METOP-C",
+      "longName": "Meteorological Operational Satellite - C",
+      "category": "Space-based Platforms › Earth Observation Satellites › Meteorological Operational Satellite (METOP)"
+    }
+  ],
+  "instruments": [
+    {
+      "uuid": "dd7c719e-5767-4ceb-b83a-66c1401dab4a",
+      "name": "VIIRS",
+      "longName": "Visible-Infrared Imager-Radiometer Suite",
+      "category": "Earth Remote Sensing Instruments › Passive Remote Sensing › Spectrometers/Radiometers › Imaging Spectrometers/Radiometers"
+    },
+    {
+      "uuid": "9a68e783-b54c-41f2-82ce-da975af38359",
+      "name": "ATMS",
+      "longName": "Advanced Technology Microwave Sounder",
+      "category": "Earth Remote Sensing Instruments › Passive Remote Sensing › Profilers/Sounders"
+    },
+    {
+      "uuid": "5ad54972-6d91-4860-aea4-7914fe7ef823",
+      "name": "CrIS",
+      "longName": "Cross-track Infrared Sounder",
+      "category": "Earth Remote Sensing Instruments › Passive Remote Sensing › Profilers/Sounders"
+    },
+    {
+      "uuid": "6af7a52e-094d-4ba7-9174-ed967260939c",
+      "name": "OMPS",
+      "longName": "Ozone Mapping and Profiler Suite",
+      "category": "Earth Remote Sensing Instruments › Passive Remote Sensing › Spectrometers/Radiometers › Spectrometers"
+    },
+    {
+      "uuid": "12a671f6-d18d-405a-9ff5-432ef2b94135",
+      "name": "ABI",
+      "longName": "Advanced Baseline Imager",
+      "category": "Earth Remote Sensing Instruments › Passive Remote Sensing › Spectrometers/Radiometers › Imaging Spectrometers/Radiometers"
+    },
+    {
+      "uuid": "ec7681c4-fbcd-4c58-8f0b-5a9b59b0b56d",
+      "name": "GLM",
+      "longName": "Geostationary Lightning Mapper",
+      "category": "Earth Remote Sensing Instruments › Passive Remote Sensing › Photon/Optical Detectors"
+    },
+    {
+      "uuid": "e64e83bd-02b3-4a47-830d-00e1aa4b04d3",
+      "name": "AVHRR",
+      "longName": "Advanced Very High Resolution Radiometer",
+      "category": "Earth Remote Sensing Instruments › Passive Remote Sensing › Spectrometers/Radiometers › Imaging Spectrometers/Radiometers"
+    }
+  ]
+}
